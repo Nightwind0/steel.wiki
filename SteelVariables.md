@@ -10,18 +10,18 @@ Numbers, booleans and strings are called "scalar" variables to differentiate the
 
 # Declaration
 
-Variables in Steel must be declared. This tells the interpreter that you would like to work with some data, and you would like to give it a name. Scalars and arrays are both declared using the 'declare' or 'var' keywords (whichever you prefer, or mix and match!). Scalars are designated with the '$' prefix, and arrays with the '@' prefix. When declaring a variable, you can "initialize it" to a value so that it starts off it's life with some data in it. Uninitialized variables are considered to be 0, or the empty string (that is, "" ). Again, arrays are covered in more detail in another tutorial. 
+Variables in Steel must be declared. This tells the interpreter that you would like to work with some data, and you would like to give it a name. Scalars and arrays are both declared using the 'declare' or 'var' keywords (whichever you prefer, or mix and match!). When declaring a variable, you can "initialize it" to a value so that it starts off it's life with some data in it. Uninitialized variables are considered to be 0, or the empty string (that is, "" ). Again, arrays are covered in more detail in another tutorial. 
 
 **Remember that anything after // is considered a comment, and is ignored by the interpreter.** These comments are for clarity to help you understand each line of steel code. 
 
-Declarations look like this: _(Incidentally, this coloring is meant for javascript and it thinks the '@' symbol is bad, thats why they are red like that)_
+Declarations look like this: _
     
-    var $x; // $x is unitialized (set to zero)
-    declare $y = $x + 2; // $y is initialized to $x (zero) plus 2. Its value is now 2.
-    declare @array; // @array has zero elements
-    declare @fib = array(1,1,2,3,5,8,13,21); // this array is filled with the start of the fibonacci sequence
-    declare $foo = "Hello"; // a string
-    const $pi = 3.14159; // this is a constant
+    var x; // x is unitialized (set to zero)
+    declare y = x + 2; // $y is initialized to $x (zero) plus 2. Its value is now 2.
+    declare array = [] // array has zero elements
+    declare fib = array(1,1,2,3,5,8,13,21); // this array is filled with the start of the fibonacci sequence
+    declare foo = "Hello"; // a string
+    const pi = 3.14159; // this is a constant
     
 
 Unlike some scripting languages, steel supports constants. A constant is just like a variable except that once it is declared, you can't modify it. You can't assign to it. You can't use += or -= or *= or any kind of assignment on a constant. Once its declared, thats it. **Arrays can't be declared constant.** Why not? Because I said so. 
